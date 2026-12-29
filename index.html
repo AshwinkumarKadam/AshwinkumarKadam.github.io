@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Ashwinkumar Kadam | Energy Markets and Risk Analysis</title>
+    <meta name="description" content="Portfolio of Ashwinkumar Kadam: power and renewables market analysis, risk analysis and Python modelling.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffbd39;
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+
+/* Top section with photo */
+.me-hero { position: relative; display: flex; align-items: center; height: 100vh; min-height: 620px; max-height: 850px; background: #14212b; }
+.me-photo { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: url(images/my_bg_1.jpg) no-repeat 75% 65% / cover; }
+.me-photo:after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(180deg, rgba(10,20,30,.55) 0, rgba(10,20,30,0) 160px), linear-gradient(90deg, rgba(10,20,30,.88) 0, rgba(10,20,30,.65) 40%, rgba(10,20,30,0) 68%); }
+.me-content { position: relative; z-index: 1; }
+.me-text { max-width: 500px; }
+.me-hello { color: #ffbd39; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; font-size: 14px; }
+.me-text h1 { color: #fff; font-size: 54px; font-weight: 800; margin: 8px 0; }
+.me-text h1 span { color: #ffbd39; }
+.me-text #typing-animation { animation: none; font-size: 26px; line-height: 1.4; min-height: 37px; }
+.me-tagline { color: rgba(255,255,255,.85); font-size: 18px; margin: 12px 0 28px; }
+.me-buttons .btn { margin: 0 10px 10px 0; }
+@media (max-width: 991.98px) {
+  .me-hero { display: block; height: auto; min-height: 0; max-height: none; }
+  .me-photo { position: relative; height: 440px; background-position: 78% 60%; }
+  .me-photo:after { background: linear-gradient(180deg, rgba(10,20,30,.45) 0, rgba(10,20,30,0) 130px, rgba(20,33,43,0) 75%, #14212b 100%); }
+  .me-content { padding-top: 20px; padding-bottom: 40px; }
+  .me-text h1 { font-size: 40px; }
+  .me-text #typing-animation { font-size: 21px; }
+}
+
+
+/* CV sections */
+.cv-photo { width: 100%; max-width: 320px; border-radius: 8px; display: block; margin-bottom: 24px; }
+.cv-facts dt { color: #ffbd39; font-size: 13px; font-weight: 600; margin-top: 12px; }
+.cv-facts dd { color: rgba(255,255,255,.85); margin: 0; line-height: 1.5; }
+.cv-sub { color: #fff; font-size: 26px; font-weight: 700; margin: 36px 0 22px; padding-bottom: 8px; border-bottom: 2px solid #ffbd39; display: inline-block; }
+.cv-skills > div { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; }
+.cv-skills strong { color: #fff; flex: 0 0 170px; font-weight: 600; }
+.cv-skills span { flex: 1 1 260px; color: rgba(255,255,255,.75); }
+#project-section .blog-entry { width: 100%; margin-bottom: 40px; }
+#project-section .blog-entry .text { float: none !important; }
+#project-section .block-20 { height: auto; aspect-ratio: 1200 / 640; }
+.resume-wrap ul { padding-left: 20px; margin-bottom: 0; }
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Ashwinkumar Kadam</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+	  <section id="home-section" class="me-hero">
+      <div class="me-photo" role="img" aria-label="Ashwinkumar standing on a rock"></div>
+      <div class="container me-content">
+        <div class="me-text">
+          <span class="me-hello">Hello!</span>
+          <h1>I'm <span>Ashwin</span></h1>
+          <div id="typing-animation"></div>
+          <p class="me-tagline">Working student in power and renewables market analysis at Uniper</p>
+          <p class="me-buttons">
+            <a href="https://linkedin.com/in/ashwinkumar-kadam" class="btn btn-primary py-3 px-4">LinkedIn</a>
+            <a href="https://github.com/AshwinkumarKadam" class="btn btn-white btn-outline-white py-3 px-4">My works</a>
+          </p>
+        </div>
+      </div>
+<script>
+
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = ['Energy Markets  ', 'Power & Renewables  ', 'Risk Analysis  ', 'Python & Databricks  '];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+    </section>
+
+
+
+    <section class="ftco-section ftco-no-pb" id="about-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-5 ftco-animate">
+            <img src="images/about-me.JPG" class="cv-photo" alt="Portrait of Ashwinkumar Kadam">
+            <dl class="cv-facts">
+              <dt>Role</dt><dd>Working Student, Power &amp; Renewables Market Analysis</dd>
+              <dt>Company</dt><dd>Uniper Global Commodities SE</dd>
+              <dt>Studies</dt><dd>M.Sc. Renewable Energy Management, TH Köln</dd>
+              <dt>Location</dt><dd>Cologne, Germany</dd>
+              <dt>Languages</dt><dd>English (C2), German (B2), Hindi (native)</dd>
+            </dl>
+          </div>
+          <div class="col-lg-8 pl-lg-5 heading-section ftco-animate">
+            <h2 class="mb-4">About Me</h2>
+            <p>I am an electrical engineer completing a master's in Renewable Energy Management at TH Köln. At Uniper I analyse long-term power and renewables markets and build Python models on Azure Databricks. Before that, I worked with virtual power plants at Statkraft.</p>
+            <h3 class="cv-sub">Skills</h3>
+            <div class="cv-skills">
+              <div><strong>Market analysis</strong><span>Power markets, fundamental analysis, sensitivity analysis</span></div>
+              <div><strong>Analytics</strong><span>Time series forecasting, machine learning, statistics, Monte Carlo</span></div>
+              <div><strong>Risk &amp; trading</strong><span>Risk analysis, hedging strategy, VPP portfolios, KPI reporting</span></div>
+              <div><strong>Data &amp; cloud</strong><span>Azure Databricks, MySQL, GitHub, API integrations</span></div>
+              <div><strong>Python</strong><span>Pandas, NumPy, SciPy, Scikit-learn, Keras, PyPSA, Django</span></div>
+              <div><strong>Energy software</strong><span>QGIS, WindPRO, RETScreen, PV*SOL, AutoCAD</span></div>
+              <div><strong>BI &amp; office</strong><span>Power BI, Excel, PowerPoint, Power Automate</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="ftco-section ftco-no-pb" id="resume-section">
+      <div class="container">
+        <div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4">Resume</h2>
+            <p>Energy markets, risk analysis and data modelling. Available for full-time work after graduation and open to relocation within Germany.</p>
+          </div>
+        </div>
+        <h3 class="cv-sub">Experience</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Nov 2025 – Present</span>
+              <h2>Working Student, Power &amp; Renewables Market Analysis</h2>
+              <span class="position">Uniper Global Commodities SE, Düsseldorf</span>
+              <ul class="mt-3">
+                <li>Perform long-term qualitative, statistical and fundamental market analysis</li>
+                <li>Build automated Python models on Azure Databricks to analyse energy market data</li>
+                <li>Create and update Power BI dashboards and case studies for stakeholders</li>
+                <li>Run sensitivity analyses for long-term projects across multiple scenarios</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">May 2024 – Jul 2025</span>
+              <h2>Intern &amp; Working Student, Virtual Power Plants</h2>
+              <span class="position">Statkraft Trading GmbH, Düsseldorf</span>
+              <ul class="mt-3">
+                <li>Supported risk and trading teams across Germany, France, UK and Nordic markets</li>
+                <li>Assessed asset exposures and market performance to strengthen VPP connectivity</li>
+                <li>Analysed production losses and anomalies using Python (Pandas, NumPy)</li>
+                <li>Identified risk drivers to improve forecasting accuracy and data reliability</li>
+                <li>Streamlined quarterly KPI and performance reports through time-series evaluations</li>
+                <li>Investigated forecasting discrepancies and consolidated trader queries</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Jan 2020 – Aug 2023</span>
+              <h2>Project Consultant</h2>
+              <span class="position">Survase Design Studio, Mumbai</span>
+              <ul class="mt-3">
+                <li>Managed projects using MEP AutoCAD drawings and Kanban boards for on-time delivery</li>
+                <li>Achieved over 80% client conversion with techno-financial analysis in Excel and Power BI</li>
+                <li>Coordinated stakeholder negotiations for efficient resource management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <h3 class="cv-sub">Education</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Oct 2023 – Present</span>
+              <h2>M.Sc. Renewable Energy Management</h2>
+              <span class="position">TH Köln, Cologne University of Applied Sciences</span>
+              <p class="mt-3">Energy markets, energy economics, LCOE calculations, decentralised energy systems, carbon accounting, solar and wind system design.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Jul 2015 – Jun 2019</span>
+              <h2>Bachelor of Engineering, Electrical Engineering</h2>
+              <span class="position">University of Mumbai</span>
+              <p class="mt-3">Energy system planning, electrical machines, electrical power systems, engineering mathematics.</p>
+            </div>
+          </div>
+        </div>
+        <h3 class="cv-sub">Certifications and activities</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Certifications</span>
+              <ul class="mt-3">
+                <li>Time Series Analysis &amp; Forecasting Models in Python (Udemy)</li>
+                <li>MySQL Bootcamp (Udemy)</li>
+                <li>Networking Foundations: Networking Basics</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Activities</span>
+              <ul class="mt-3">
+                <li>Student Council member, Faculty 12, TH Köln (Apr 2024 – Apr 2025)</li>
+                <li>Freelance content creator and writer, e-journalism website (Jan – Sep 2021)</li>
+                <li>Industrial exposure training, TATA Power (Dec 2017 – Jan 2018)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4">Projects</h2>
+            <p>Selected projects in energy markets, forecasting, risk and spatial analysis.</p>
+          </div>
+        </div>
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <div class="block-20" style="background-image: url('images/thumb_hedging.jpg');"></div>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading">Commodity Hedge Strategy Optimisation</h3>
+                <p>RWE risk case study: a Python Monte Carlo model with 10,000 scenarios to split a 36-month LNG supply contract across spot, futures and OTC.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/AshwinkumarKadam/energy_demand_model_analysis" class="block-20 zoom-effect" style="background-image: url('images/thumb_load.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/AshwinkumarKadam/energy_demand_model_analysis">Energy Load Forecasting</a></h3>
+                <p>Cleaned and explored hourly electricity demand data and benchmarked Linear Regression, Ridge, Random Forest and XGBoost with time-series cross-validation.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/AshwinkumarKadam/DWD_weather_forecast_data_pull_automation_Job" class="block-20 zoom-effect" style="background-image: url('images/thumb_weather.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/AshwinkumarKadam/DWD_weather_forecast_data_pull_automation_Job">Weather Forecast Data Pipeline</a></h3>
+                <p>Automated retrieval of DWD MOSMIX forecasts for Cologne, used in a project that built synthetic PV generation curves for TH Köln and back-tested them on 2023 data.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/AshwinkumarKadam/AI-enabled-voice-assistant-project" class="block-20 zoom-effect" style="background-image: url('images/thumb_assistant.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/AshwinkumarKadam/AI-enabled-voice-assistant-project">AI Enabled Voice Assistant</a></h3>
+                <p>A Python voice assistant that responds to commands and uses Google's Gemini API for conversational answers.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/AshwinkumarKadam/Spatial-analysis-of-emergency-health-services-delivery-system-in-K-ln-Germany" class="block-20 zoom-effect" style="background-image: url('images/thumb_gis.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/AshwinkumarKadam/Spatial-analysis-of-emergency-health-services-delivery-system-in-K-ln-Germany">GIS Analysis of Emergency Health Services</a></h3>
+                <p>Spatial analysis and mapping of emergency health service delivery in Cologne.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/AshwinkumarKadam/Renewable-Energy-project-reports" class="block-20 zoom-effect" style="background-image: url('images/thumb_wind.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/AshwinkumarKadam/Renewable-Energy-project-reports">Renewable Energy Project Reports</a></h3>
+                <p>Wind park planning in Fischbach-Höhe, Cologne, simulated in WindPRO, and a regional study of the energy transition in Cordoba, Argentina.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="container">
+      </div>
+
+	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<!-- <div class="container"> -->
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> Github  </span> </h2>
+						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
+						<br>
+						<p><a href="https://github.com/AshwinkumarKadam" class="btn btn-primary py-3 px-5">GitHub</a></p>
+						</div>
+					</div>
+				</div>
+			<!-- </div> -->
+		</div>
+	</section>
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info justify-content-center mb-5">
+          <div class="col-md-6 col-lg-5 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Cologne, Germany</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-5 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:official.ashkadam@gmail.com">official.ashkadam@gmail.com</a></p>
+	          </div>
+          </div>
+
+		  <div class="container">
+			<br>
+			<br>
+			<div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/kcmAwcXMW8yB8eZn7" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
+				</div>
+			</div>
+				<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+					  <li class="ftco-animate normal-txt">Find me on  </li>
+					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
+					  <li class="ftco-animate"><a href="https://linkedin.com/in/ashwinkumar-kadam"><span class="icon-linkedin"></span></a></li>  
+					  <!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-twitter"></span></a></li> -->
+					  <!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-facebook"></span></a></li>
+				      <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li> -->
+					</ul>
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
